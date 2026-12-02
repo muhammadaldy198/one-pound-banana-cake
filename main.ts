@@ -1,0 +1,6 @@
+import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
+// Five pounds, one tube pan, no guessing for the first-time baker.
+const recipe = "ONE-POUND BANANA CAKE — banana-first, tender for days\n1 lb/454g each: plain flour, soft butter, sugar, eggs (about 8), peeled very ripe bananas. Plus 2 tsp baking powder, 1 tsp salt, 2 tsp vanilla.\nHeat oven 325°F/165°C. Grease/flour a 10-inch tube pan.\n1) Beat butter+sugar 3 min until pale/fluffy; beat in eggs one at a time.\n2) Mash bananas to loose purée; stir in with vanilla.\n3) Fold in flour, baking powder, salt just until no dry streaks. Scrape into pan; level top.\nBake 75–90 min until deeply golden, springy, and a skewer shows moist crumbs, not wet batter. Rest 15 min, turn out, cool 1 hour. Buttery crumb, warm banana aroma.\nVariations: (a) Brown butter, cool, proceed; fold in 100g toasted walnuts. (b) Swap 50g flour for cocoa; add 100g dark-chocolate chunks.\nTips: Moist—stop mixing when flour vanishes; overmixing toughens. Even rise—room-temperature butter/eggs + level batter prevent a lopsided dome. Banana flavour—use fruit more black than yellow; pale bananas bake bland.";
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", recipe);
+chmodSync("/output/entry.txt", 0o644);
